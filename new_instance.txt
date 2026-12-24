@@ -1,1 +1,1 @@
-http:
+https://github.com/frizxy/dehsetlaunchermods/releases/download/123/26.4.zip
